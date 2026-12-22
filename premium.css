@@ -2645,3 +2645,116 @@ body {
   object-fit: contain;
   object-position: center;
 }
+
+
+
+/* MUSTAPHA — Free facial mask promotion */
+.mask-offer {
+  padding: 85px 7%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(35px, 6vw, 85px);
+  background: linear-gradient(120deg, #171612, #211e18 55%, #151411);
+  border-top: 1px solid rgba(198,163,106,.22);
+  border-bottom: 1px solid rgba(198,163,106,.22);
+}
+
+.mask-offer-image {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(198,163,106,.45);
+  background: #111;
+}
+
+.mask-offer-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.mask-offer-tag {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  padding: 10px 15px;
+  background: rgba(18,17,14,.88);
+  border: 1px solid rgba(198,163,106,.65);
+  color: #e2c38f;
+  font-size: 9px;
+  letter-spacing: .16em;
+}
+
+.mask-offer-content .eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: .2em;
+}
+
+.mask-offer-content h2 {
+  margin: 15px 0 20px;
+  color: var(--cream);
+  font-family: var(--serif);
+  font-size: clamp(30px, 3.5vw, 46px);
+  font-weight: 400;
+  line-height: 1.18;
+}
+
+.mask-offer-content h2 span {
+  color: var(--gold-light);
+}
+
+.mask-offer-description {
+  max-width: 470px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.mask-offer-description strong {
+  color: var(--gold-light);
+  letter-spacing: .08em;
+}
+
+.mask-offer-validity {
+  margin: 25px 0;
+  color: var(--gold-light);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.mask-offer-button {
+  min-height: 49px;
+  padding: 0 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: var(--gold);
+  color: #17140f;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  transition: background .25s ease, transform .25s ease;
+}
+
+.mask-offer-button:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 760px) {
+  .mask-offer {
+    padding: 65px 6%;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .mask-offer-content h2 {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+}
